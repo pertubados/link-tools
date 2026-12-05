@@ -65,7 +65,7 @@ Abre a página num navegador, captura Requisições, Respostas e WebSockets, e e
 Você precisa de **Python 3.10+** e `pip`.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/link-tools.git
+git clone https://github.com/pertubados/link-tools.git
 cd link-tools
 pip install -r requirements.txt
 ```
