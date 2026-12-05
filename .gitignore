@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.md
+!README.md
+!*/README.md
+api-flow.md
+bruto.json
+destinos.*
+mapa.md
